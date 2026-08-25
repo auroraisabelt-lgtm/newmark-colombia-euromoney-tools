@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<!-- saved from url=(0064)file:///C:/Users/AT126268/Downloads/Newmark_Landing_Final_9.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Costos y Tendencias de Oficinas · Newmark LATAM 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --blue:#006BB6;--navy:#003E69;--accent:#23C4FF;
+  --cream:#F7F4EF;--white:#FFFFFF;--black:#000000;
+  --charcoal:#333333;--dgray:#666666;--mgray:#999999;
+  --lgray:#CCCCCC;--pearl:#E5E5E5;
+  --teal:#6FA6A7;--silver:#A0C8DB;
+  --eff:#6FA6A7;--med:#006BB6;--alt:#003E69;
+  --green:#1a6e3c;
+}
+html{scroll-behavior:smooth}
+body{background:var(--white);font-family:'Open Sans',sans-serif;font-weight:300;overflow-x:hidden;cursor:none;}input,textarea,select{cursor:text!important;}button{cursor:pointer!important;}a{cursor:pointer!important;}
+#cur{width:10px;height:10px;background:var(--blue);border-radius:50%;position:fixed;z-index:9999;pointer-events:none;transform:translate(-50%,-50%);transition:width .15s,height .15s,background .2s;}
+#cur-ring{width:28px;height:28px;border:1.5px solid rgba(0,107,182,.45);border-radius:50%;position:fixed;z-index:9998;pointer-events:none;transform:translate(-50%,-50%);transition:all .07s linear;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:500;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 52px;background:rgba(0,62,105,.97);backdrop-filter:blur(16px);border-bottom:3px solid var(--blue);}
+.n-logo{font-family:'Open Sans',sans-serif;font-size:17px;font-weight:700;letter-spacing:.22em;color:var(--white);text-transform:uppercase;}
+.n-links{display:flex;gap:24px;align-items:center;}
+.n-links a{font-family:'Open Sans',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:rgba(255,255,255,.6);text-decoration:none;transition:color .2s;cursor:none;}
+.n-links a:hover{color:var(--white);}
+/* LANG TOGGLE */
+.lang-toggle{display:flex;align-items:center;gap:0;border:1px solid rgba(255,255,255,.2);overflow:hidden;}
+.lang-btn{font-family:'Open Sans',sans-serif;font-size:10px;letter-spacing:.12em;font-weight:700;padding:6px 14px;background:transparent;color:rgba(255,255,255,.5);border:none;cursor:none;transition:all .2s;}
+.lang-btn.active{background:var(--blue);color:var(--white);}
+.lang-sep{width:1px;height:100%;background:rgba(255,255,255,.2);}
+.n-dl{font-family:'Open Sans',sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--navy);background:var(--white);border:none;padding:8px 20px;cursor:none;transition:background .2s;}
+.n-dl:hover{background:var(--cream);}
+
+/* HERO */
+.hero{min-height:100vh;background:var(--navy);padding:130px 60px 80px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.018) 0,rgba(255,255,255,.018) 1px,transparent 1px,transparent 14px);}
+.hero-bar{position:absolute;top:0;left:0;right:0;height:3px;background:var(--blue);}
+.h-ey{font-family:'Open Sans',sans-serif;font-size:10px;letter-spacing:.3em;text-transform:uppercase;font-weight:700;color:var(--accent);display:flex;align-items:center;gap:12px;animation:fu .6s .1s both;}
+.h-ey::before{content:'';width:22px;height:1px;background:var(--accent);}
+.h-h1{font-family:'Libre Baskerville',serif;font-size:clamp(44px,6vw,82px);font-weight:400;color:var(--white);line-height:1.04;margin-top:22px;max-width:680px;animation:fu .7s .25s both;}
+.h-lead{font-family:'Open Sans',sans-serif;font-size:15px;color:rgba(255,255,255,.6);line-height:1.75;max-width:520px;margin-top:20px;animation:fu .7s .4s both;}
+.h-pills{display:flex;gap:10px;margin-top:32px;flex-wrap:wrap;animation:fu .7s .55s both;}
+.h-pill{font-family:'Open Sans',sans-serif;font-size:10px;letter-spacing:.12em;color:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.12);padding:5px 14px;}
+.h-arrow{display:inline-flex;align-items:center;gap:8px;margin-top:36px;font-family:'Open Sans',sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent);cursor:none;animation:fu .7s .65s both;}
+.h-bounce{animation:bob 1.6s 1.5s ease infinite;}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+
+/* SECTION COMMON */
+.sec-ey{font-family:'Open Sans',sans-serif;font-size:9px;letter-spacing:.32em;text-transform:uppercase;font-weight:700;color:var(--blue);display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+.sec-ey::before{content:'';width:20px;height:2px;background:var(--blue);}
+.sec-ey.w{color:var(--accent);}
+.sec-ey.w::before{background:var(--accent);}
+.sec-title{font-family:'Libre Baskerville',serif;font-size:clamp(26px,3.2vw,40px);color:var(--black);font-weight:400;margin-bottom:8px;}
+.sec-title.w{color:var(--white);}
+.sec-sub{font-family:'Open Sans',sans-serif;font-size:14px;color:var(--dgray);max-width:560px;line-height:1.65;margin-bottom:48px;}
+.sec-sub.w{color:rgba(255,255,255,.55);}
+
+/* STANDARDS */
+#estandares{padding:80px 60px 72px;background:var(--white);border-top:3px solid var(--blue);}
+.std-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--pearl);border:1px solid var(--pearl);}
+.stdc{background:var(--white);display:flex;flex-direction:column;transition:box-shadow .25s;}
+.stdc:hover{box-shadow:0 4px 28px rgba(0,107,182,.12);z-index:2;}
+.stdc-top{height:4px;}
+.stdc.eff .stdc-top{background:var(--eff);}
+.stdc.med .stdc-top{background:var(--med);}
+.stdc.alt .stdc-top{background:var(--alt);}
+.stdc-photo{width:100%;aspect-ratio:16/10;overflow:hidden;position:relative;}
+.stdc-photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;display:block;}
+.stdc:hover .stdc-photo img{transform:scale(1.04);}
+.stdc-photo-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(0,0,0,.55) 100%);}
+.stdc-photo-badge{position:absolute;bottom:14px;left:14px;font-family:'Open Sans',sans-serif;font-size:9px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;padding:4px 12px;}
+.stdc.eff .stdc-photo-badge{color:var(--eff);background:rgba(111,166,167,.15);border:1px solid rgba(111,166,167,.5);}
+.stdc.med .stdc-photo-badge{color:white;background:rgba(0,107,182,.4);border:1px solid rgba(0,107,182,.6);}
+.stdc.alt .stdc-photo-badge{color:white;background:rgba(0,62,105,.5);border:1px solid rgba(0,62,105,.7);}
+.stdc-body{padding:24px 26px 28px;flex:1;display:flex;flex-direction:column;}
+.stdc-name{font-family:'Libre Baskerville',serif;font-size:20px;color:var(--black);margin-bottom:8px;}
+.stdc-desc{font-family:'Open Sans',sans-serif;font-size:12px;color:var(--dgray);line-height:1.65;margin-bottom:16px;flex:1;}
+.stdc-specs{display:flex;flex-direction:column;gap:5px;margin-bottom:20px;}
+.stdc-spec{display:flex;gap:8px;font-family:'Open Sans',sans-serif;font-size:11px;color:var(--charcoal);line-height:1.4;}
+.stdc-spec::before{content:'–';color:var(--blue);flex-shrink:0;}
+.stdc-price-row{border-top:1px solid var(--pearl);padding-top:16px;display:flex;align-items:baseline;gap:8px;}
+.stdc-from{font-family:'Open Sans',sans-serif;font-size:10px;color:var(--mgray);letter-spacing:.06em;text-transform:uppercase;}
+.stdc-price{font-family:'Libre Baskerville',serif;font-size:30px;font-weight:400;}
+.stdc.eff .stdc-price{color:var(--eff);}
+.stdc.med .stdc-price{color:var(--med);}
+.stdc.alt .stdc-price{color:var(--alt);}
+.stdc-uom{font-family:'Open Sans',sans-serif;font-size:10px;color:var(--mgray);}
+
+/* COMPARADOR */
+#comparador{background:var(--cream);padding:72px 60px 64px;border-top:3px solid var(--blue);}
+.slider-control{background:var(--white);border:1px solid var(--pearl);padding:36px 44px 28px;margin-bottom:32px;}
+.sc-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px;gap:16px;}
+.sc-title{font-family:'Libre Baskerville',serif;font-size:22px;color:var(--black);font-weight:400;}
+.sc-hint{font-family:'Open Sans',sans-serif;font-size:11px;color:var(--mgray);line-height:1.5;max-width:280px;text-align:right;}
+.slbl-row{display:grid;grid-template-columns:1fr 1fr 1fr;margin-bottom:16px;}
+.slbl{text-align:center;transition:opacity .2s;}
+.slbl:first-child{text-align:left;}
+.slbl:last-child{text-align:right;}
+.slbl-name{font-family:'Open Sans',sans-serif;font-size:9px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:4px;}
+.slbl.eff .slbl-name{color:var(--eff);}
+.slbl.med .slbl-name{color:var(--med);}
+.slbl.alt .slbl-name{color:var(--alt);}
+.slbl-p{font-family:'Open Sans',sans-serif;font-size:11px;color:var(--charcoal);}
+.slbl.dim{opacity:.3;}
+.rtrack{position:relative;padding:12px 0;margin-bottom:8px;}
+input[type=range]{-webkit-appearance:none;width:100%;height:8px;background:transparent;position:relative;z-index:2;cursor:none;outline:none;}
+.rtrack-bg{position:absolute;top:50%;transform:translateY(-50%);left:0;right:0;height:8px;background:linear-gradient(90deg,rgba(111,166,167,.2) 0 33%,rgba(0,107,182,.2) 33% 67%,rgba(0,62,105,.2) 67% 100%);pointer-events:none;}
+.rtrack-fill{position:absolute;top:50%;transform:translateY(-50%);left:0;height:8px;background:linear-gradient(90deg,var(--eff),var(--med),var(--alt));pointer-events:none;}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--white);border:3px solid var(--blue);box-shadow:0 2px 14px rgba(0,107,182,.35);cursor:none;transition:transform .15s,box-shadow .15s;}
+input[type=range]:active::-webkit-slider-thumb{transform:scale(1.15);box-shadow:0 4px 20px rgba(0,107,182,.45);}
+input[type=range]::-moz-range-thumb{width:34px;height:34px;border-radius:50%;background:var(--white);border:3px solid var(--blue);box-shadow:0 2px 14px rgba(0,107,182,.35);cursor:none;}
+.rbubble{position:absolute;top:-48px;transform:translateX(-50%);background:var(--navy);color:var(--white);font-family:'Open Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 14px;pointer-events:none;white-space:nowrap;}
+.rbubble::after{content:'';position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--navy);border-bottom:0;}
+.raxis{display:flex;justify-content:space-between;font-family:'Open Sans',sans-serif;font-size:9px;color:var(--mgray);margin-top:4px;}
+
+.ctry-table{background:var(--white);border:1px solid var(--pearl);}
+.ctry-table-head{display:grid;grid-template-columns:180px 1fr 90px 80px 110px;gap:0;padding:12px 20px;border-bottom:2px solid var(--blue);background:var(--navy);}
+.cth{font-family:'Open Sans',sans-serif;font-size:9px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.6);}
+.cth.ac{color:var(--accent);}
+.ctry-row{display:grid;grid-template-columns:180px 1fr 90px 80px 110px;gap:0;padding:0 20px;border-bottom:1px solid var(--pearl);align-items:center;transition:background .15s;cursor:default;min-height:54px;}
+.ctry-row:last-child{border-bottom:none;}
+.ctry-row:hover{background:var(--cream);}
+.cr-country{display:flex;align-items:center;gap:10px;}
+.cr-flag{font-size:20px;flex-shrink:0;}
+.cr-name{font-family:'Open Sans',sans-serif;font-size:13px;font-weight:600;color:var(--charcoal);}
+.cr-region{font-family:'Open Sans',sans-serif;font-size:10px;color:var(--mgray);}
+.cr-bar-cell{padding:0 16px 0 0;}
+.cr-bar-wrap{height:5px;background:var(--pearl);overflow:hidden;}
+.cr-bar-active{height:100%;transition:width .5s cubic-bezier(.16,1,.3,1),background .3s;}
+.cr-val{font-family:'Libre Baskerville',serif;font-size:20px;font-weight:400;text-align:right;transition:all .3s;}
+.cr-val.eff-active{color:var(--eff);}
+.cr-val.med-active{color:var(--med);}
+.cr-val.alt-active{color:var(--alt);}
+.cr-sf{font-family:'Open Sans',sans-serif;font-size:11px;color:var(--mgray);text-align:right;}
+.cr-diff{font-family:'Open Sans',sans-serif;font-size:10px;font-weight:700;text-align:right;}
+.cr-diff.up{color:var(--green);}
+.cr-diff.zero{color:var(--mgray);}
+.capex-strip{background:var(--navy);padding:22px 44px;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:32px;}
+.cxs-item{padding:0 24px;border-right:1px solid rgba(255,255,255,.08);text-align:center;transition:opacity .3s;}
+.cxs-item:last-child{border:none;}
+.cxs-label{font-family:'Open Sans',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:10px;}
+.cxs-bars{display:flex;gap:4px;height:36px;align-items:flex-end;justify-content:center;}
+.cxs-bar{transition:height .5s cubic-bezier(.16,1,.3,1);border-radius:2px 2px 0 0;width:14px;}
+.cxs-bar.h{background:var(--blue);}
+.cxs-bar.m{background:var(--teal);}
+.cxs-bar.s{background:var(--silver);}
+.cxs-pcts{display:flex;gap:4px;justify-content:center;margin-top:4px;}
+.cxs-pct{font-family:'Libre Baskerville',serif;font-size:11px;width:32px;text-align:center;color:rgba(255,255,255,.6);}
+
+/* ═══ CHECKLIST ═══ */
+#checklist{background:var(--navy);padding:80px 60px 72px;border-top:3px solid var(--blue);}
+.cl-layout{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;margin-top:48px;align-items:start;}
+.cl-intro{font-family:'Open Sans',sans-serif;font-size:14px;color:rgba(255,255,255,.6);line-height:1.75;margin-bottom:28px;}
+.cl-source{font-family:'Open Sans',sans-serif;font-size:10px;color:rgba(255,255,255,.3);padding:12px 16px;border-left:2px solid rgba(0,107,182,.4);line-height:1.55;font-style:italic;}
+.cl-progress-wrap{margin-top:28px;}
+.cl-progress-label{font-family:'Open Sans',sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.4);margin-bottom:8px;}
+.cl-progress-bar-bg{height:6px;background:rgba(255,255,255,.08);border-radius:3px;overflow:hidden;}
+.cl-progress-bar{height:100%;background:linear-gradient(90deg,var(--teal),var(--accent));border-radius:3px;transition:width .5s cubic-bezier(.16,1,.3,1);width:0%;}
+.cl-progress-count{font-family:'Libre Baskerville',serif;font-size:28px;color:var(--white);margin-top:10px;}
+.cl-progress-count span{font-family:'Open Sans',sans-serif;font-size:13px;color:rgba(255,255,255,.4);margin-left:6px;}
+.cl-complete-msg{margin-top:16px;padding:14px 18px;background:rgba(26,110,60,.15);border:1px solid rgba(26,110,60,.3);font-family:'Open Sans',sans-serif;font-size:12px;color:#4ade80;line-height:1.5;display:none;}
+.cl-complete-msg.show{display:block;}
+
+/* CHECKLIST ITEMS */
+.cl-list{display:flex;flex-direction:column;gap:0;}
+.cl-item{
+  display:flex;align-items:flex-start;gap:16px;
+  padding:18px 20px;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  background:rgba(255,255,255,.02);
+  cursor:none;transition:background .2s;
+  position:relative;
+}
+.cl-item:last-child{border-bottom:none;}
+.cl-item:hover{background:rgba(255,255,255,.04);}
+.cl-item.checked{background:rgba(26,110,60,.08);}
+.cl-item.checked::after{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--teal);}
+/* Custom checkbox */
+.cl-checkbox{
+  width:22px;height:22px;flex-shrink:0;
+  border:2px solid rgba(255,255,255,.25);
+  border-radius:2px;
+  background:transparent;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .2s;margin-top:1px;
+}
+.cl-item.checked .cl-checkbox{background:var(--teal);border-color:var(--teal);}
+.cl-check-icon{opacity:0;transition:opacity .15s;color:white;font-size:13px;font-weight:700;line-height:1;}
+.cl-item.checked .cl-check-icon{opacity:1;}
+.cl-num{font-family:'Libre Baskerville',serif;font-size:22px;color:rgba(255,255,255,.15);min-width:28px;transition:color .2s;line-height:1.2;}
+.cl-item.checked .cl-num{color:var(--teal);}
+.cl-text{flex:1;}
+.cl-item-title{font-family:'Open Sans',sans-serif;font-size:13px;font-weight:600;color:rgba(255,255,255,.85);line-height:1.4;margin-bottom:3px;transition:color .2s;}
+.cl-item.checked .cl-item-title{color:rgba(255,255,255,.5);text-decoration:line-through;text-decoration-color:rgba(111,166,167,.5);}
+.cl-item-desc{font-family:'Open Sans',sans-serif;font-size:11px;color:rgba(255,255,255,.35);line-height:1.5;}
+/* Reset button */
+.cl-reset{font-family:'Open Sans',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.3);background:transparent;border:1px solid rgba(255,255,255,.12);padding:7px 18px;cursor:none;margin-top:16px;transition:all .2s;display:block;}
+.cl-reset:hover{color:rgba(255,255,255,.7);border-color:rgba(255,255,255,.3);}
+
+/* TEAM */
+#equipo{background:var(--white);padding:72px 60px;border-top:3px solid var(--blue);}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--pearl);border:1px solid var(--pearl);margin-top:44px;}
+.tc{background:var(--white);padding:36px 30px;transition:background .2s;cursor:default;}
+.tc:hover{background:var(--cream);}
+.tc-rule{width:28px;height:2px;background:var(--blue);margin-bottom:18px;}
+.tc-name{font-family:'Libre Baskerville',serif;font-size:20px;color:var(--black);}
+.tc-title{font-family:'Libre Baskerville',serif;font-size:13px;font-style:italic;color:var(--charcoal);margin-top:2px;}
+.tc-region{font-family:'Open Sans',sans-serif;font-size:9px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--blue);margin:8px 0 14px;}
+.tc-email{font-family:'Open Sans',sans-serif;font-size:11px;color:var(--blue);text-decoration:none;cursor:none;}
+
+/* CTA */
+#cta{background:var(--navy);padding:0 60px 72px;}
+.cta-box{background:var(--blue);padding:72px 64px;text-align:center;position:relative;overflow:hidden;}
+.cta-box::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.025) 0,rgba(255,255,255,.025) 1px,transparent 1px,transparent 14px);}
+.cta-box::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent);}
+.cta-ey{font-family:'Open Sans',sans-serif;font-size:9px;letter-spacing:.35em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.6);margin-bottom:16px;position:relative;z-index:1;}
+.cta-title{font-family:'Libre Baskerville',serif;font-size:clamp(32px,4.5vw,56px);font-weight:400;color:var(--white);line-height:1.1;margin-bottom:20px;position:relative;z-index:1;}
+.cta-title em{font-style:italic;}
+.cta-body{font-family:'Open Sans',sans-serif;font-size:14px;font-weight:300;color:rgba(255,255,255,.7);max-width:480px;margin:0 auto 36px;line-height:1.75;position:relative;z-index:1;}
+.cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
+.btn-w{font-family:'Open Sans',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;padding:13px 30px;background:var(--white);color:var(--blue);border:none;cursor:none;transition:background .2s;}
+.btn-w:hover{background:var(--cream);}
+.btn-o{font-family:'Open Sans',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:400;padding:13px 30px;background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.35);cursor:none;transition:border-color .2s;}
+.btn-o:hover{border-color:rgba(255,255,255,.7);}
+.cta-stats{display:flex;gap:48px;justify-content:center;margin-top:52px;padding-top:40px;border-top:1px solid rgba(255,255,255,.12);position:relative;z-index:1;flex-wrap:wrap;}
+.cs-n{font-family:'Libre Baskerville',serif;font-size:30px;font-weight:400;color:var(--white);}
+.cs-l{font-family:'Open Sans',sans-serif;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-top:3px;}
+
+footer{background:var(--navy);border-top:3px solid var(--blue);padding:22px 52px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.f-logo{font-family:'Open Sans',sans-serif;font-size:15px;font-weight:700;letter-spacing:.22em;color:var(--white);text-transform:uppercase;}
+.f-legal{font-family:'Open Sans',sans-serif;font-size:10px;color:rgba(255,255,255,.3);max-width:540px;line-height:1.5;}
+.f-url{font-family:'Open Sans',sans-serif;font-size:11px;color:var(--accent);letter-spacing:.12em;text-decoration:none;cursor:none;}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1);}
+.reveal.up{opacity:1;transform:translateY(0);}
+
+@media(max-width:900px){
+  /* CURSOR off on touch */
+  #cur,#cur-ring{display:none;}
+  *{cursor:auto!important;}
+
+  /* NAV */
+  nav{padding:0 16px;height:52px;}
+  .n-links{display:none;}
+  .n-logo{font-size:14px;}
+  .n-dl{padding:6px 14px;font-size:9px;}
+
+  /* HERO */
+  .hero{padding:90px 20px 56px;min-height:auto;}
+  .h-h1{font-size:clamp(36px,9vw,52px);}
+  .h-lead{font-size:14px;}
+  .h-pills{gap:8px;}
+  .h-pill{font-size:9px;padding:4px 10px;}
+
+  /* STANDARDS */
+  #estandares{padding:52px 20px 44px;}
+  .std-grid{grid-template-columns:1fr;}
+  .stdc-photo{aspect-ratio:16/9;}
+
+  /* COMPARADOR */
+  #comparador{padding:52px 20px 44px;}
+  .slider-control{padding:24px 20px 20px;}
+  .sc-top{flex-direction:column;gap:8px;}
+  .sc-hint{text-align:left;max-width:100%;}
+  .sc-title{font-size:18px;}
+  .slbl-name{font-size:8px;letter-spacing:.14em;}
+  .slbl-p{font-size:10px;}
+  /* Table — show only 3 cols on mobile */
+  .ctry-table-head{grid-template-columns:1fr auto auto;padding:10px 14px;}
+  .ctry-row{grid-template-columns:1fr auto auto;padding:0 14px;min-height:52px;}
+  .cth:nth-child(2),.cth:nth-child(4),.cth:nth-child(5){display:none;}
+  .cr-bar-cell,.cr-sf,.cr-diff{display:none;}
+  .cr-name{font-size:12px;}
+  .cr-region{font-size:9px;}
+  .cr-val{font-size:16px;}
+  /* CAPEX strip — stack vertically */
+  .capex-strip{grid-template-columns:1fr;padding:20px;gap:20px;}
+  .cxs-item{border:none;padding:0;border-bottom:1px solid rgba(255,255,255,.06);padding-bottom:16px;}
+  .cxs-item:last-child{border:none;padding-bottom:0;}
+
+  /* CHECKLIST */
+  #checklist{padding:52px 20px 44px;}
+  .cl-layout{grid-template-columns:1fr;gap:32px;}
+  .cl-item{padding:14px 16px;gap:12px;}
+  .cl-num{font-size:18px;min-width:24px;}
+  .cl-item-title{font-size:12px;}
+  .cl-item-desc{font-size:10px;}
+
+  /* TEAM */
+  #equipo{padding:52px 20px 44px;}
+  .team-grid{grid-template-columns:1fr;}
+
+  /* CTA */
+  #cta{padding:0 20px 52px;}
+  .cta-box{padding:44px 24px;}
+  .cta-stats{gap:24px;}
+  .cs-n{font-size:22px;}
+
+  /* FOOTER */
+  footer{padding:20px;flex-direction:column;text-align:center;gap:12px;}
+  .f-legal{font-size:9px;}
+}
+
+@media(max-width:480px){
+  .h-h1{font-size:32px;}
+  .sec-title{font-size:24px;}
+  .stdc-price{font-size:24px;}
+  input[type=range]::-webkit-slider-thumb{width:28px;height:28px;}
+  .cr-val{font-size:14px;}
+  .cta-title{font-size:28px;}
+  .cta-btns{flex-direction:column;align-items:center;}
+  .btn-w,.btn-o{width:100%;text-align:center;}
+  .lang-toggle{display:flex;}
+}
+
+/* ═══ LEAD POPUP ═══ */
+.popup-overlay{position:fixed;inset:0;z-index:2000;background:rgba(0,28,55,.8);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;padding:20px;}
+.popup-overlay.open{opacity:1;pointer-events:all;}
+.popup-box{background:var(--white);width:100%;max-width:480px;position:relative;overflow:hidden;transform:translateY(20px) scale(.97);transition:transform .35s cubic-bezier(.16,1,.3,1);}
+.popup-overlay.open .popup-box{transform:translateY(0) scale(1);}
+.popup-top{height:4px;background:linear-gradient(90deg,var(--eff),var(--med),var(--alt));}
+.popup-header{background:var(--navy);padding:28px 32px 24px;position:relative;overflow:hidden;}
+.popup-header::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.018) 0,rgba(255,255,255,.018) 1px,transparent 1px,transparent 14px);}
+.popup-logo{font-family:'Open Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:var(--white);text-transform:uppercase;margin-bottom:10px;position:relative;z-index:1;}
+.popup-title{font-family:'Libre Baskerville',serif;font-size:22px;font-weight:400;color:var(--white);line-height:1.2;position:relative;z-index:1;}
+.popup-title em{font-style:italic;color:var(--accent);}
+.popup-sub{font-family:'Open Sans',sans-serif;font-size:12px;color:rgba(255,255,255,.55);margin-top:6px;line-height:1.5;position:relative;z-index:1;}
+.popup-close{position:absolute;top:14px;right:14px;z-index:2;width:28px;height:28px;background:rgba(255,255,255,.1);border:none;color:rgba(255,255,255,.6);font-size:16px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s;}
+.popup-close:hover{background:rgba(255,255,255,.2);}
+.popup-body{padding:28px 32px 32px;}
+.popup-field{margin-bottom:16px;}
+.popup-label{font-family:'Open Sans',sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--charcoal);display:block;margin-bottom:6px;}
+.popup-input{width:100%;height:42px;border:1.5px solid var(--pearl);padding:0 14px;font-family:'Open Sans',sans-serif;font-size:13px;font-weight:300;color:var(--charcoal);background:var(--white);outline:none;transition:border-color .2s;-webkit-appearance:none;border-radius:0;cursor:text!important;}
+.popup-input:focus{border-color:var(--blue);}
+.popup-input::placeholder{color:var(--lgray);}
+.popup-submit{width:100%;height:46px;background:var(--blue);color:var(--white);border:none;font-family:'Open Sans',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;cursor:pointer;transition:background .2s;margin-top:6px;}
+.popup-submit:hover{background:var(--navy);}
+.popup-privacy{font-family:'Open Sans',sans-serif;font-size:10px;color:var(--mgray);text-align:center;margin-top:12px;line-height:1.5;}
+.popup-success{display:none;padding:48px 32px;text-align:center;}
+.popup-success.show{display:block;}
+.popup-body.hidden{display:none;}
+.popup-success-icon{width:56px;height:56px;background:rgba(26,110,60,.1);border:2px solid rgba(26,110,60,.3);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:22px;}
+.popup-success-title{font-family:'Libre Baskerville',serif;font-size:22px;color:var(--black);margin-bottom:10px;}
+.popup-success-sub{font-family:'Open Sans',sans-serif;font-size:13px;color:var(--dgray);line-height:1.65;margin-bottom:24px;}
+.popup-success-btn{font-family:'Open Sans',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;padding:12px 28px;background:var(--blue);color:var(--white);border:none;cursor:pointer;transition:background .2s;}
+.popup-success-btn:hover{background:var(--navy);}
+
+/* ═══ SHARE BAR ═══ */
+.share-bar{
+  background:var(--cream);
+  border-top:1px solid var(--pearl);
+  border-bottom:3px solid var(--blue);
+  padding:20px 52px;
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:16px;
+}
+.share-label{font-family:'Open Sans',sans-serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--mgray);}
+.share-btns{display:flex;gap:8px;flex-wrap:wrap;}
+.share-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:'Open Sans',sans-serif;font-size:11px;font-weight:600;
+  padding:9px 18px;border:none;cursor:pointer;
+  text-decoration:none;transition:all .2s;
+  letter-spacing:.04em;
+}
+.share-btn.linkedin{background:#0A66C2;color:#fff;}
+.share-btn.linkedin:hover{background:#084e96;}
+.share-btn.whatsapp{background:#25D366;color:#fff;}
+.share-btn.whatsapp:hover{background:#1aab52;}
+.share-btn.twitter{background:#000;color:#fff;}
+.share-btn.twitter:hover{background:#222;}
+.share-btn.email{background:var(--navy);color:#fff;}
+.share-btn.email:hover{background:#002a4a;}
+.share-btn svg{width:15px;height:15px;fill:currentColor;flex-shrink:0;}
+@media(max-width:900px){
+  .share-bar{padding:16px 20px;}
+  .share-label{width:100%;}
+}
+</style>
+</head>
+<body>
+<div id="cur" style="left: 900px; top: 625px; width: 10px; height: 10px;"></div>
+<div id="cur-ring" style="left: 992.409px; top: 623.24px; width: 28px; height: 28px; border-color: rgba(0, 107, 182, 0.45);"></div>
+
+<!-- ═══ NAV ═══ -->
+<nav>
+  <div class="n-logo">NEWMARK</div>
+  <div class="n-links">
+    <a href="#estandares" data-i18n="nav.standards">Estándares</a>
+    <a href="#comparador" data-i18n="nav.comparator">Comparador</a>
+    <a href="#checklist" data-i18n="nav.checklist">Checklist PM</a>
+    <a href="#equipo" data-i18n="nav.team">Equipo</a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang(&#39;es&#39;)">ES</button>
+      <div class="lang-sep"></div>
+      <button class="lang-btn" onclick="setLang(&#39;en&#39;)">EN</button>
+    </div>
+  </div>
+  <button class="n-dl" data-i18n="nav.download" onclick="openPopup()">↓ Descargar guía</button>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-bar"></div>
+  <div class="h-ey" data-i18n="hero.eyebrow">Newmark LATAM · Project Management · 2026</div>
+  <h1 class="h-h1" data-i18n="hero.h1">Costos y Tendencias<br>de Oficinas en<br>América Latina</h1>
+  <p class="h-lead" data-i18n="hero.lead">El índice de referencia para Real Estate Corporativo en la región. Explora los tres estándares de inversión y compara los 14 mercados con un solo slider.</p>
+  <div class="h-pills">
+    <span class="h-pill" data-i18n="hero.p1">14 mercados</span>
+    <span class="h-pill" data-i18n="hero.p2">3 estándares</span>
+    <span class="h-pill">USD/m² · USD/SF</span>
+    <span class="h-pill">Hard · Soft · FF&amp;E</span>
+  </div>
+  <div class="h-arrow"><span data-i18n="hero.explore">Explorar</span> <span class="h-bounce">↓</span></div>
+</section>
+
+<!-- ═══ ESTÁNDARES ═══ -->
+<section id="estandares">
+  <div class="sec-ey reveal up" data-i18n="std.eyebrow">¿Qué incluye cada estándar?</div>
+  <h2 class="sec-title reveal up" style="transition-delay:.1s" data-i18n="std.title">Entiende las diferencias<br>antes de decidir.</h2>
+  <p class="sec-sub reveal up" style="transition-delay:.2s" data-i18n="std.sub">Tres niveles de especificación con impactos muy distintos en experiencia, imagen y costo.</p>
+  <div class="std-grid reveal up" style="transition-delay:.3s">
+    <!-- EFICIENTE -->
+    <div class="stdc eff">
+      <div class="stdc-top"></div>
+      <div class="stdc-photo">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=75" alt="Estándar Eficiente" loading="lazy">
+        <div class="stdc-photo-overlay"></div>
+        <div class="stdc-photo-badge" data-i18n="std.eff.badge">Estándar Eficiente</div>
+      </div>
+      <div class="stdc-body">
+        <div class="stdc-name" data-i18n="std.eff.name">Funcional y cost-effective</div>
+        <div class="stdc-desc" data-i18n="std.eff.desc">Diseño orientado a la productividad con materiales nacionales. Acabados de pintura, look industrial con instalaciones a la vista.</div>
+        <div class="stdc-specs">
+          <span class="stdc-spec" data-i18n="std.eff.s1">Pisos de vinilo o alfombra de baldosas</span>
+          <span class="stdc-spec" data-i18n="std.eff.s2">Techo / placa a la vista, look industrial</span>
+          <span class="stdc-spec" data-i18n="std.eff.s3">Iluminación ON/OFF, líneas empotradas</span>
+          <span class="stdc-spec" data-i18n="std.eff.s4">Mobiliario ergonómico de gama media-baja</span>
+          <span class="stdc-spec" data-i18n="std.eff.s5">AV básico con conexiones a mesa</span>
+        </div>
+        <div class="stdc-price-row"><span class="stdc-from" data-i18n="std.from">Desde</span><span class="stdc-price">$815</span><span class="stdc-uom">USD/m²</span></div>
+      </div>
+    </div>
+    <!-- MEDIO -->
+    <div class="stdc med">
+      <div class="stdc-top"></div>
+      <div class="stdc-photo">
+        <img src="https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1600&q=75" alt="Estándar Medio" loading="lazy">
+        <div class="stdc-photo-overlay"></div>
+        <div class="stdc-photo-badge" data-i18n="std.med.badge">Estándar Medio</div>
+      </div>
+      <div class="stdc-body">
+        <div class="stdc-name" data-i18n="std.med.name">Imagen corporativa sólida</div>
+        <div class="stdc-desc" data-i18n="std.med.desc">Equilibrio entre imagen representativa y eficiencia de inversión. Materiales de calidad, detalles en madera, iluminación diseñada.</div>
+        <div class="stdc-specs">
+          <span class="stdc-spec" data-i18n="std.med.s1">Pisos de piedra o tapete gama media nacional</span>
+          <span class="stdc-spec" data-i18n="std.med.s2">Techos de yeso con iluminación regulable</span>
+          <span class="stdc-spec" data-i18n="std.med.s3">Revestimientos en madera, acabados curados</span>
+          <span class="stdc-spec" data-i18n="std.med.s4">Mobiliario gama media-alta, ergonómico</span>
+          <span class="stdc-spec" data-i18n="std.med.s5">AV integrado con videoconferencia sencilla</span>
+        </div>
+        <div class="stdc-price-row"><span class="stdc-from" data-i18n="std.from">Desde</span><span class="stdc-price">$1,025</span><span class="stdc-uom">USD/m²</span></div>
+      </div>
+    </div>
+    <!-- ALTO -->
+    <div class="stdc alt">
+      <div class="stdc-top"></div>
+      <div class="stdc-photo">
+        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1600&q=75" alt="Estándar Alto" loading="lazy">
+        <div class="stdc-photo-overlay"></div>
+        <div class="stdc-photo-badge" data-i18n="std.alt.badge">Estándar Alto</div>
+      </div>
+      <div class="stdc-body">
+        <div class="stdc-name" data-i18n="std.alt.name">Experiencia premium de clase mundial</div>
+        <div class="stdc-desc" data-i18n="std.alt.desc">Arquitectura de interiores de alto nivel. Materiales importados, tecnología AV de última generación, acústica personalizada.</div>
+        <div class="stdc-specs">
+          <span class="stdc-spec" data-i18n="std.alt.s1">Pisos de piedra importada en grandes formatos</span>
+          <span class="stdc-spec" data-i18n="std.alt.s2">Techo cofrado con LED integrado y escénica</span>
+          <span class="stdc-spec" data-i18n="std.alt.s3">Doble acristalamiento piso-techo, premium</span>
+          <span class="stdc-spec" data-i18n="std.alt.s4">Mobiliario premium, carpintería a medida</span>
+          <span class="stdc-spec" data-i18n="std.alt.s5">AV última generación totalmente integrado</span>
+        </div>
+        <div class="stdc-price-row"><span class="stdc-from" data-i18n="std.from">Desde</span><span class="stdc-price">$1,434</span><span class="stdc-uom">USD/m²</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COMPARADOR ═══ -->
+<section id="comparador">
+  <div class="sec-ey reveal up" data-i18n="cmp.eyebrow">Comparador interactivo · 14 mercados</div>
+  <h2 class="sec-title reveal up" style="transition-delay:.1s" data-i18n="cmp.title">Mueve el slider.<br>Todos los países. En tiempo real.</h2>
+  <div class="slider-control reveal up" style="transition-delay:.2s">
+    <div class="sc-top">
+      <div class="sc-title" id="sc-std-title" data-i18n="cmp.std.eff">Estándar Eficiente</div>
+      <div class="sc-hint" data-i18n="cmp.hint">Arrastra entre los tres estándares para comparar precios en todos los mercados simultáneamente</div>
+    </div>
+    <div class="slbl-row">
+      <div class="slbl eff" id="slbl-eff"><div class="slbl-name" data-i18n="std.eff.badge">Eficiente</div><div class="slbl-p">$815 – $1,800/m²</div></div>
+      <div class="slbl med dim" id="slbl-med"><div class="slbl-name" data-i18n="std.med.badge">Medio</div><div class="slbl-p">$1,025 – $2,100/m²</div></div>
+      <div class="slbl alt dim" id="slbl-alt"><div class="slbl-name" data-i18n="std.alt.badge">Alto</div><div class="slbl-p">$1,434 – $2,500/m²</div></div>
+    </div>
+    <div class="rtrack" id="rtrack">
+      <div class="rtrack-bg"></div>
+      <div class="rtrack-fill" id="rfill" style="width:0%"></div>
+      <div class="rbubble" id="rbubble" style="left: 17px;">Eficiente</div>
+      <input type="range" id="slider" min="0" max="100" value="0" step="1">
+    </div>
+    <div class="raxis"><span data-i18n="cmp.axis.left">← Menor inversión</span><span data-i18n="cmp.axis.right">Mayor inversión →</span></div>
+  </div>
+  <div class="ctry-table reveal up" style="transition-delay:.3s">
+    <div class="ctry-table-head">
+      <div class="cth" data-i18n="cmp.col.country">País</div>
+      <div class="cth" data-i18n="cmp.col.position">Posición relativa en LATAM</div>
+      <div class="cth ac" data-i18n="cmp.col.usdm">USD/m²</div>
+      <div class="cth" data-i18n="cmp.col.usdsf">USD/SF</div>
+      <div class="cth" id="head-diff" data-i18n="cmp.col.base">Línea base</div>
+    </div>
+    <div id="ctry-rows"><div class="ctry-row" id="cr-0"><div class="cr-country"><span class="cr-flag">🇦🇷</span><div><div class="cr-name">Argentina</div><div class="cr-region">Cono Sur</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-0"><div class="cr-bar-active" id="ba-0" style="width: 33%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-0">$830</div><div class="cr-sf" id="csf-0">USD 77</div><div class="cr-diff zero" id="cd-0">base</div></div><div class="ctry-row" id="cr-1"><div class="cr-country"><span class="cr-flag">🇧🇧</span><div><div class="cr-name">Barbados</div><div class="cr-region">Caribe</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-1"><div class="cr-bar-active" id="ba-1" style="width: 60%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-1">$1,500</div><div class="cr-sf" id="csf-1">USD 139</div><div class="cr-diff zero" id="cd-1">base</div></div><div class="ctry-row" id="cr-2"><div class="cr-country"><span class="cr-flag">🇧🇷</span><div><div class="cr-name">Brasil</div><div class="cr-region">Sudamérica</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-2"><div class="cr-bar-active" id="ba-2" style="width: 35%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-2">$870</div><div class="cr-sf" id="csf-2">USD 81</div><div class="cr-diff zero" id="cd-2">base</div></div><div class="ctry-row" id="cr-3"><div class="cr-country"><span class="cr-flag">🇨🇱</span><div><div class="cr-name">Chile</div><div class="cr-region">Sudamérica</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-3"><div class="cr-bar-active" id="ba-3" style="width: 40%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-3">$1,002</div><div class="cr-sf" id="csf-3">USD 93</div><div class="cr-diff zero" id="cd-3">base</div></div><div class="ctry-row" id="cr-4"><div class="cr-country"><span class="cr-flag">🇨🇴</span><div><div class="cr-name">Colombia</div><div class="cr-region">Sudamérica</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-4"><div class="cr-bar-active" id="ba-4" style="width: 37%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-4">$920</div><div class="cr-sf" id="csf-4">USD 86</div><div class="cr-diff zero" id="cd-4">base</div></div><div class="ctry-row" id="cr-5"><div class="cr-country"><span class="cr-flag">🇨🇷</span><div><div class="cr-name">Costa Rica</div><div class="cr-region">Centroamérica</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-5"><div class="cr-bar-active" id="ba-5" style="width: 42%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-5">$1,050</div><div class="cr-sf" id="csf-5">USD 98</div><div class="cr-diff zero" id="cd-5">base</div></div><div class="ctry-row" id="cr-6"><div class="cr-country"><span class="cr-flag">🇸🇻</span><div><div class="cr-name">El Salvador</div><div class="cr-region">Centroamérica</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-6"><div class="cr-bar-active" id="ba-6" style="width: 33%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-6">$815</div><div class="cr-sf" id="csf-6">USD 76</div><div class="cr-diff zero" id="cd-6">base</div></div><div class="ctry-row" id="cr-7"><div class="cr-country"><span class="cr-flag">🇬🇹</span><div><div class="cr-name">Guatemala</div><div class="cr-region">Centroamérica</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-7"><div class="cr-bar-active" id="ba-7" style="width: 33%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-7">$815</div><div class="cr-sf" id="csf-7">USD 76</div><div class="cr-diff zero" id="cd-7">base</div></div><div class="ctry-row" id="cr-8"><div class="cr-country"><span class="cr-flag">🇯🇲</span><div><div class="cr-name">Jamaica</div><div class="cr-region">Caribe</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-8"><div class="cr-bar-active" id="ba-8" style="width: 65%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-8">$1,620</div><div class="cr-sf" id="csf-8">USD 151</div><div class="cr-diff zero" id="cd-8">base</div></div><div class="ctry-row" id="cr-9"><div class="cr-country"><span class="cr-flag">🇲🇽</span><div><div class="cr-name">México</div><div class="cr-region">México</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-9"><div class="cr-bar-active" id="ba-9" style="width: 46%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-9">$1,150</div><div class="cr-sf" id="csf-9">USD 107</div><div class="cr-diff zero" id="cd-9">base</div></div><div class="ctry-row" id="cr-10"><div class="cr-country"><span class="cr-flag">🇵🇦</span><div><div class="cr-name">Panamá</div><div class="cr-region">Centroamérica</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-10"><div class="cr-bar-active" id="ba-10" style="width: 39%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-10">$980</div><div class="cr-sf" id="csf-10">USD 91</div><div class="cr-diff zero" id="cd-10">base</div></div><div class="ctry-row" id="cr-11"><div class="cr-country"><span class="cr-flag">🇵🇪</span><div><div class="cr-name">Perú</div><div class="cr-region">Sudamérica</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-11"><div class="cr-bar-active" id="ba-11" style="width: 38%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-11">$950</div><div class="cr-sf" id="csf-11">USD 88</div><div class="cr-diff zero" id="cd-11">base</div></div><div class="ctry-row" id="cr-12"><div class="cr-country"><span class="cr-flag">🇸🇷</span><div><div class="cr-name">Suriname</div><div class="cr-region">Sudamérica</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-12"><div class="cr-bar-active" id="ba-12" style="width: 38%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-12">$950</div><div class="cr-sf" id="csf-12">USD 88</div><div class="cr-diff zero" id="cd-12">base</div></div><div class="ctry-row" id="cr-13"><div class="cr-country"><span class="cr-flag">🇹🇹</span><div><div class="cr-name">Trinidad y Tobago</div><div class="cr-region">Caribe</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-13"><div class="cr-bar-active" id="ba-13" style="width: 72%; background: rgb(111, 166, 167);"></div></div></div><div class="cr-val eff-active" id="cv-13">$1,800</div><div class="cr-sf" id="csf-13">USD 167</div><div class="cr-diff zero" id="cd-13">base</div></div></div>
+  </div>
+  <div class="capex-strip reveal up" style="transition-delay:.4s" id="capex-strip"><div class="cxs-item" id="cxs-eff" style="opacity: 1;"><div class="cxs-label">Estándar Eficiente · CAPEX</div><div class="cxs-bars"><div class="cxs-bar h" id="cxb-h-eff" style="height: 21px;"></div><div class="cxs-bar m" id="cxb-m-eff" style="height: 7px;"></div><div class="cxs-bar s" id="cxb-s-eff" style="height: 6px;"></div></div><div class="cxs-pcts"><span class="cxs-pct">63%</span><span class="cxs-pct">20%</span><span class="cxs-pct">17%</span></div></div><div class="cxs-item" id="cxs-med" style="opacity: 0.4;"><div class="cxs-label">Estándar Medio · CAPEX</div><div class="cxs-bars"><div class="cxs-bar h" id="cxb-h-med" style="height: 21px;"></div><div class="cxs-bar m" id="cxb-m-med" style="height: 9px;"></div><div class="cxs-bar s" id="cxb-s-med" style="height: 4px;"></div></div><div class="cxs-pcts"><span class="cxs-pct">63%</span><span class="cxs-pct">25%</span><span class="cxs-pct">12%</span></div></div><div class="cxs-item" id="cxs-alt" style="opacity: 0.4;"><div class="cxs-label">Estándar Alto · CAPEX</div><div class="cxs-bars"><div class="cxs-bar h" id="cxb-h-alt" style="height: 20px;"></div><div class="cxs-bar m" id="cxb-m-alt" style="height: 10px;"></div><div class="cxs-bar s" id="cxb-s-alt" style="height: 4px;"></div></div><div class="cxs-pcts"><span class="cxs-pct">58%</span><span class="cxs-pct">30%</span><span class="cxs-pct">12%</span></div></div></div>
+</section>
+
+<!-- ═══ CHECKLIST PM ═══ -->
+<section id="checklist">
+  <div class="sec-ey w reveal up" data-i18n="cl.eyebrow">Checklist operativo · Project Management</div>
+  <h2 class="sec-title w reveal up" style="transition-delay:.1s" data-i18n="cl.title">7 puntos que definen<br>un proyecto exitoso.</h2>
+  <div class="cl-layout">
+    <div>
+      <p class="cl-intro reveal up" style="transition-delay:.2s" data-i18n="cl.intro">Antes de iniciar cualquier adecuación de oficina, estos son los criterios clave que el equipo de Project Management de Newmark valida en cada proyecto de la región.</p>
+      <div class="cl-source reveal up" style="transition-delay:.3s" data-i18n="cl.source">Fuente: Guía de Costos y Tendencias de Oficinas en América Latina 2026 · Newmark Project Management · Página 9</div>
+      <div class="cl-progress-wrap reveal up" style="transition-delay:.4s">
+        <div class="cl-progress-label" data-i18n="cl.progress">Completado</div>
+        <div class="cl-progress-bar-bg"><div class="cl-progress-bar" id="cl-bar" style="width: 0%;"></div></div>
+        <div class="cl-progress-count"><span id="cl-count">0</span><span data-i18n="cl.of"> / 7 puntos</span></div>
+        <div class="cl-complete-msg" id="cl-complete" data-i18n="cl.complete">✓ Checklist completo. Tu proyecto está listo para iniciar con criterios de clase mundial.</div>
+        <button class="cl-reset" onclick="resetChecklist()" data-i18n="cl.reset">↺ Reiniciar checklist</button>
+      </div>
+    </div>
+    <div class="cl-list reveal up" id="cl-list" style="transition-delay:.2s"><div class="cl-item" data-idx="0"><div class="cl-checkbox"><span class="cl-check-icon">✓</span></div><div class="cl-num">01</div><div class="cl-text"><div class="cl-item-title">Alinear paleta de colores con tipos de tarea por zona</div><div class="cl-item-desc">Colaboración, social, concentración — cada zona con su criterio cromático definido.</div></div></div><div class="cl-item" data-idx="1"><div class="cl-checkbox"><span class="cl-check-icon">✓</span></div><div class="cl-num">02</div><div class="cl-text"><div class="cl-item-title">Solicitar mock-ups físicos en obra</div><div class="cl-item-desc">Validar con la iluminación y mobiliario definitivos antes de aprobar.</div></div></div><div class="cl-item" data-idx="2"><div class="cl-checkbox"><span class="cl-check-icon">✓</span></div><div class="cl-num">03</div><div class="cl-text"><div class="cl-item-title">Especificar producto con detalle completo</div><div class="cl-item-desc">Marca, serie, color, código, LRV, acabado, VOC, sistema de aplicación y preparación de superficie.</div></div></div><div class="cl-item" data-idx="3"><div class="cl-checkbox"><span class="cl-check-icon">✓</span></div><div class="cl-num">04</div><div class="cl-text"><div class="cl-item-title">Limitar número de colores por frente de trabajo</div><div class="cl-item-desc">Optimizar a 1 base + 1–2 acentos por frente para contener costos y plazos.</div></div></div><div class="cl-item" data-idx="4"><div class="cl-checkbox"><span class="cl-check-icon">✓</span></div><div class="cl-num">05</div><div class="cl-text"><div class="cl-item-title">Incluir criterios de aceptación en QA/QC</div><div class="cl-item-desc">Uniformidad, cubrimiento, juntas limpias. Sin criterio no hay control real.</div></div></div><div class="cl-item" data-idx="5"><div class="cl-checkbox"><span class="cl-check-icon">✓</span></div><div class="cl-num">06</div><div class="cl-text"><div class="cl-item-title">Plan de mantenimiento preventivo</div><div class="cl-item-desc">Zonas de alto tránsito con pinturas de alta lavabilidad. Calendario de retoques definido.</div></div></div><div class="cl-item" data-idx="6"><div class="cl-checkbox"><span class="cl-check-icon">✓</span></div><div class="cl-num">07</div><div class="cl-text"><div class="cl-item-title">Buscar créditos WELL y LEED en materiales</div><div class="cl-item-desc">Materiales de bajas emisiones VOC y confort visual desde el pliego de especificaciones.</div></div></div></div>
+  </div>
+</section>
+
+<!-- ═══ EQUIPO ═══ -->
+<section id="equipo">
+  <div class="sec-ey reveal up" data-i18n="team.eyebrow">El equipo detrás del reporte</div>
+  <h2 class="sec-title reveal up" style="transition-delay:.1s" data-i18n="team.title">Tres líderes. Una metodología. 14 mercados.</h2>
+  <div class="team-grid reveal up" style="transition-delay:.2s">
+    <div class="tc"><div class="tc-rule"></div><div class="tc-name">Carlos Alvarado</div><div class="tc-title" data-i18n="team.c1.title">Project Management</div><div class="tc-region" data-i18n="team.c1.region">Cobertura Centroamérica</div><a class="tc-email" href="mailto:carlos.alvarado@nmrk.com"><span class="__cf_email__" data-cfemail="ec8f8d9e80839fc28d809a8d9e8d8883ac82819e87c28f8381">[email&nbsp;protected]</span></a></div>
+    <div class="tc"><div class="tc-rule"></div><div class="tc-name">Juan Esteban Zabala</div><div class="tc-title" data-i18n="team.c2.title">Senior Managing Director, PM</div><div class="tc-region" data-i18n="team.c2.region">Cobertura Sudamérica</div><a class="tc-email" href="mailto:juan.zabala@nmrk.com"><span class="__cf_email__" data-cfemail="28425d49460652494a4944496846455a43064b4745">[email&nbsp;protected]</span></a></div>
+    <div class="tc"><div class="tc-rule"></div><div class="tc-name">Mauricio Kuri</div><div class="tc-title" data-i18n="team.c3.title">Managing Director, PM</div><div class="tc-region" data-i18n="team.c3.region">Cobertura México</div><a class="tc-email" href="mailto:mauricio.kuri@nmrk.com"><span class="__cf_email__" data-cfemail="4b262a3e392228222465203e39220b2526392065282426">[email&nbsp;protected]</span></a></div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+
+<!-- ═══ SHARE BAR ═══ -->
+<div class="share-bar" id="share-bar">
+  <span class="share-label" id="share-label">Compartir este reporte</span>
+  <div class="share-btns">
+    <a class="share-btn linkedin" id="share-li" href="#" target="_blank" rel="noopener" onclick="shareLinkedIn()">
+      <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+      LinkedIn
+    </a>
+    <a class="share-btn whatsapp" id="share-wa" href="#" target="_blank" rel="noopener" onclick="shareWhatsApp()">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+      WhatsApp
+    </a>
+    <a class="share-btn twitter" id="share-tw" href="#" target="_blank" rel="noopener" onclick="shareTwitter()">
+      <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.259 5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+      X / Twitter
+    </a>
+    <a class="share-btn email" id="share-em" href="#" onclick="shareEmail()">
+      <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg>
+      Email
+    </a>
+  </div>
+</div>
+
+<section id="cta">
+  <div class="cta-box reveal up">
+    <div class="cta-ey">Newmark LATAM · 2026</div>
+    <h2 class="cta-title" data-i18n="cta.title">¿Tu oficina está lista<br>para <em>2026?</em></h2>
+    <p class="cta-body" data-i18n="cta.body">Nuestro equipo puede guiarte desde el diagnóstico hasta la entrega. El primer diagnóstico no tiene costo.</p>
+    <div class="cta-btns">
+      <button class="btn-w" data-i18n="cta.btn1">Solicitar diagnóstico gratuito</button>
+      <button class="btn-o" data-i18n="cta.btn2" onclick="openPopup()">Descargar la guía PDF</button>
+    </div>
+    <div class="cta-stats">
+      <div><div class="cs-n">14</div><div class="cs-l" data-i18n="cta.s1">Mercados</div></div>
+      <div><div class="cs-n">3</div><div class="cs-l" data-i18n="cta.s2">Líderes PM</div></div>
+      <div><div class="cs-n">2026</div><div class="cs-l" data-i18n="cta.s3">Datos actualizados</div></div>
+      <div><div class="cs-n">nmrk.lat</div><div class="cs-l" data-i18n="cta.s4">Sitio web</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">NEWMARK</div>
+  <div class="f-legal" data-i18n="footer.legal">Valores en USD. Metodología paramétrica. Sujetos a variación de tipo de cambio. © 2026 Newmark. Todos los derechos reservados.</div>
+  <a class="f-url" href="https://nmrk.lat/">nmrk.lat</a>
+</footer>
+
+
+<!-- LEAD POPUP -->
+<div id="popup-overlay" style="position:fixed;inset:0;z-index:2000;background:rgba(0,28,55,.82);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;padding:20px;">
+  <div style="background:#fff;width:100%;max-width:460px;position:relative;overflow:hidden;transform:translateY(20px) scale(.97);transition:transform .35s cubic-bezier(.16,1,.3,1);" id="popup-box">
+    <div style="height:4px;background:linear-gradient(90deg,#6FA6A7,#006BB6,#003E69);"></div>
+    <div style="background:#003E69;padding:26px 30px 22px;position:relative;">
+      <button onclick="closePopup()" style="position:absolute;top:12px;right:12px;width:26px;height:26px;background:rgba(255,255,255,.12);border:none;color:rgba(255,255,255,.7);font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;">✕</button>
+      <div style="font-family:&#39;Open Sans&#39;,sans-serif;font-size:11px;font-weight:700;letter-spacing:.2em;color:#fff;text-transform:uppercase;margin-bottom:8px;">NEWMARK</div>
+      <div id="pp-title" style="font-family:&#39;Libre Baskerville&#39;,serif;font-size:21px;font-weight:400;color:#fff;line-height:1.2;">Descarga la <em style="color:#23C4FF;">Guía 2026</em></div>
+      <div id="pp-sub" style="font-family:&#39;Open Sans&#39;,sans-serif;font-size:12px;color:rgba(255,255,255,.55);margin-top:6px;line-height:1.5;">Completa tus datos y el equipo de Newmark LATAM se pondrá en contacto contigo.</div>
+    </div>
+    <div id="pp-body" style="padding:26px 30px 28px;">
+      <div style="margin-bottom:14px;">
+        <label id="pp-l-name" style="font-family:&#39;Open Sans&#39;,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#333;display:block;margin-bottom:6px;">Nombre completo</label>
+        <input id="pp-name" type="text" placeholder="Ej. María González" autocomplete="name" style="width:100%;height:40px;border:1.5px solid #E5E5E5;padding:0 12px;font-family:&#39;Open Sans&#39;,sans-serif;font-size:13px;color:#333;outline:none;cursor:text;">
+      </div>
+      <div style="margin-bottom:14px;">
+        <label id="pp-l-company" style="font-family:&#39;Open Sans&#39;,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#333;display:block;margin-bottom:6px;">Empresa</label>
+        <input id="pp-company" type="text" placeholder="Ej. Empresa S.A." autocomplete="organization" style="width:100%;height:40px;border:1.5px solid #E5E5E5;padding:0 12px;font-family:&#39;Open Sans&#39;,sans-serif;font-size:13px;color:#333;outline:none;cursor:text;">
+      </div>
+      <div style="margin-bottom:18px;">
+        <label id="pp-l-email" style="font-family:&#39;Open Sans&#39;,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#333;display:block;margin-bottom:6px;">Correo electrónico</label>
+        <input id="pp-email" type="email" placeholder="nombre@empresa.com" autocomplete="email" style="width:100%;height:40px;border:1.5px solid #E5E5E5;padding:0 12px;font-family:&#39;Open Sans&#39;,sans-serif;font-size:13px;color:#333;outline:none;cursor:text;">
+      </div>
+      <button id="pp-submit" onclick="submitLead()" style="width:100%;height:44px;background:#006BB6;color:#fff;border:none;font-family:&#39;Open Sans&#39;,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;cursor:pointer;">Solicitar guía</button>
+      <div id="pp-privacy" style="font-family:&#39;Open Sans&#39;,sans-serif;font-size:10px;color:#999;text-align:center;margin-top:12px;line-height:1.5;">Newmark respeta tu privacidad. Tu información no será compartida con terceros.</div>
+    </div>
+    <div id="pp-success" style="display:none;padding:44px 30px;text-align:center;">
+      <div style="width:52px;height:52px;background:rgba(26,110,60,.1);border:2px solid rgba(26,110,60,.3);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-size:20px;">✓</div>
+      <div id="pp-s-title" style="font-family:&#39;Libre Baskerville&#39;,serif;font-size:22px;color:#000;margin-bottom:10px;">¡Gracias!</div>
+      <div id="pp-s-sub" style="font-family:&#39;Open Sans&#39;,sans-serif;font-size:13px;color:#666;line-height:1.65;margin-bottom:22px;">Tu solicitud fue registrada. Nuestro equipo se pondrá en contacto contigo pronto.</div>
+      <button id="pp-s-btn" onclick="closePopup()" style="font-family:&#39;Open Sans&#39;,sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;padding:11px 26px;background:#006BB6;color:#fff;border:none;cursor:pointer;">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ── CURSOR ── */
+const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
+let mx=400,my=300,rx=400,ry=300;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
+(function lp(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(lp);})();
+document.querySelectorAll('button,a,.stdc,.tc').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.style.width='18px';cur.style.height='18px';ring.style.width='44px';ring.style.height='44px';ring.style.borderColor='rgba(0,107,182,.8)';});
+  el.addEventListener('mouseleave',()=>{cur.style.width='10px';cur.style.height='10px';ring.style.width='28px';ring.style.height='28px';ring.style.borderColor='rgba(0,107,182,.45)';});
+});
+
+/* ── i18n ── */
+const T={
+  es:{
+    "nav.standards":"Estándares","nav.comparator":"Comparador","nav.checklist":"Checklist PM","nav.team":"Equipo","nav.download":"↓ Descargar guía",
+    "hero.eyebrow":"Newmark LATAM · Project Management · 2026",
+    "hero.h1":"Costos y Tendencias<br>de Oficinas en<br>América Latina",
+    "hero.lead":"El índice de referencia para Real Estate Corporativo en la región. Explora los tres estándares de inversión y compara los 14 mercados con un solo slider.",
+    "hero.p1":"14 mercados","hero.p2":"3 estándares","hero.explore":"Explorar",
+    "std.eyebrow":"¿Qué incluye cada estándar?","std.title":"Entiende las diferencias<br>antes de decidir.",
+    "std.sub":"Tres niveles de especificación con impactos muy distintos en experiencia, imagen y costo.",
+    "std.from":"Desde",
+    "std.eff.badge":"Estándar Eficiente","std.eff.name":"Funcional y cost-effective",
+    "std.eff.desc":"Diseño orientado a la productividad con materiales nacionales. Acabados de pintura, look industrial con instalaciones a la vista.",
+    "std.eff.s1":"Pisos de vinilo o alfombra de baldosas","std.eff.s2":"Techo / placa a la vista, look industrial","std.eff.s3":"Iluminación ON/OFF, líneas empotradas","std.eff.s4":"Mobiliario ergonómico de gama media-baja","std.eff.s5":"AV básico con conexiones a mesa",
+    "std.med.badge":"Estándar Medio","std.med.name":"Imagen corporativa sólida",
+    "std.med.desc":"Equilibrio entre imagen representativa y eficiencia de inversión. Materiales de calidad, detalles en madera, iluminación diseñada.",
+    "std.med.s1":"Pisos de piedra o tapete gama media nacional","std.med.s2":"Techos de yeso con iluminación regulable","std.med.s3":"Revestimientos en madera, acabados curados","std.med.s4":"Mobiliario gama media-alta, ergonómico","std.med.s5":"AV integrado con videoconferencia sencilla",
+    "std.alt.badge":"Estándar Alto","std.alt.name":"Experiencia premium de clase mundial",
+    "std.alt.desc":"Arquitectura de interiores de alto nivel. Materiales importados, tecnología AV de última generación, acústica personalizada.",
+    "std.alt.s1":"Pisos de piedra importada en grandes formatos","std.alt.s2":"Techo cofrado con LED integrado y escénica","std.alt.s3":"Doble acristalamiento piso-techo, premium","std.alt.s4":"Mobiliario premium, carpintería a medida","std.alt.s5":"AV última generación totalmente integrado",
+    "cmp.eyebrow":"Comparador interactivo · 14 mercados","cmp.title":"Mueve el slider.<br>Todos los países. En tiempo real.",
+    "cmp.std.eff":"Estándar Eficiente","cmp.std.med":"Estándar Medio","cmp.std.alt":"Estándar Alto",
+    "cmp.hint":"Arrastra entre los tres estándares para comparar precios en todos los mercados simultáneamente",
+    "cmp.axis.left":"← Menor inversión","cmp.axis.right":"Mayor inversión →",
+    "cmp.col.country":"País","cmp.col.position":"Posición relativa en LATAM","cmp.col.usdm":"USD/m²","cmp.col.usdsf":"USD/SF","cmp.col.base":"Línea base","cmp.col.vs":"vs Eficiente",
+    "cl.eyebrow":"Checklist operativo · Project Management","cl.title":"7 puntos que definen<br>un proyecto exitoso.",
+    "cl.intro":"Antes de iniciar cualquier adecuación de oficina, estos son los criterios clave que el equipo de Project Management de Newmark valida en cada proyecto de la región.",
+    "cl.source":"Fuente: Guía de Costos y Tendencias de Oficinas en América Latina 2026 · Newmark Project Management · Página 9",
+    "cl.progress":"Completado","cl.of":" / 7 puntos",
+    "cl.complete":"✓ Checklist completo. Tu proyecto está listo para iniciar con criterios de clase mundial.",
+    "cl.reset":"↺ Reiniciar checklist",
+    "team.eyebrow":"El equipo detrás del reporte","team.title":"Tres líderes. Una metodología. 14 mercados.",
+    "team.c1.title":"Project Management","team.c1.region":"Cobertura Centroamérica",
+    "team.c2.title":"Senior Managing Director, PM","team.c2.region":"Cobertura Sudamérica",
+    "team.c3.title":"Managing Director, PM","team.c3.region":"Cobertura México",
+    "cta.title":"¿Tu oficina está lista<br>para <em>2026?</em>",
+    "cta.body":"Nuestro equipo puede guiarte desde el diagnóstico hasta la entrega. El primer diagnóstico no tiene costo.",
+    "cta.btn1":"Solicitar diagnóstico gratuito","cta.btn2":"Descargar la guía PDF",
+    "cta.s1":"Mercados","cta.s2":"Líderes PM","cta.s3":"Datos actualizados","cta.s4":"Sitio web",
+    "footer.legal":"Valores en USD. Metodología paramétrica. Sujetos a variación de tipo de cambio. © 2026 Newmark. Todos los derechos reservados."
+  },
+  en:{
+    "nav.standards":"Standards","nav.comparator":"Comparator","nav.checklist":"PM Checklist","nav.team":"Team","nav.download":"↓ Download guide",
+    "hero.eyebrow":"Newmark LATAM · Project Management · 2026",
+    "hero.h1":"Office Construction<br>& Fit-Out Costs<br>Latin America",
+    "hero.lead":"The reference index for Corporate Real Estate in the region. Explore three investment standards and compare 14 markets with a single slider.",
+    "hero.p1":"14 markets","hero.p2":"3 standards","hero.explore":"Explore",
+    "std.eyebrow":"What does each standard include?","std.title":"Understand the differences<br>before you decide.",
+    "std.sub":"Three specification levels with very different impacts on experience, image and cost.",
+    "std.from":"From",
+    "std.eff.badge":"Efficient Standard","std.eff.name":"Functional & cost-effective",
+    "std.eff.desc":"Productivity-focused design with local materials. Paint finishes, industrial look with exposed installations.",
+    "std.eff.s1":"Vinyl or carpet tile flooring","std.eff.s2":"Exposed ceiling / industrial look","std.eff.s3":"ON/OFF lighting, recessed strips","std.eff.s4":"Mid-low range ergonomic furniture","std.eff.s5":"Basic AV with table connections",
+    "std.med.badge":"Mid Standard","std.med.name":"Solid corporate image",
+    "std.med.desc":"Balance between representative image and investment efficiency. Quality materials, wood details, designed lighting.",
+    "std.med.s1":"Stone or mid-range national carpet flooring","std.med.s2":"Gypsum ceilings with dimmable lighting","std.med.s3":"Wood cladding, refined finishes","std.med.s4":"Mid-high range ergonomic furniture","std.med.s5":"Integrated AV with basic video conferencing",
+    "std.alt.badge":"High Standard","std.alt.name":"World-class premium experience",
+    "std.alt.desc":"High-end interior architecture. Imported materials, state-of-the-art AV, custom acoustics.",
+    "std.alt.s1":"Imported stone flooring in large formats","std.alt.s2":"Coffered ceiling with integrated LED","std.alt.s3":"Floor-to-ceiling double glazing, premium","std.alt.s4":"Premium furniture, custom millwork","std.alt.s5":"Latest-gen AV fully integrated",
+    "cmp.eyebrow":"Interactive comparator · 14 markets","cmp.title":"Move the slider.<br>All countries. In real time.",
+    "cmp.std.eff":"Efficient Standard","cmp.std.med":"Mid Standard","cmp.std.alt":"High Standard",
+    "cmp.hint":"Drag across the three standards to compare prices across all markets simultaneously",
+    "cmp.axis.left":"← Lower investment","cmp.axis.right":"Higher investment →",
+    "cmp.col.country":"Country","cmp.col.position":"Relative position in LATAM","cmp.col.usdm":"USD/m²","cmp.col.usdsf":"USD/SF","cmp.col.base":"Baseline","cmp.col.vs":"vs Efficient",
+    "cl.eyebrow":"Operational Checklist · Project Management","cl.title":"7 points that define<br>a successful project.",
+    "cl.intro":"Before starting any office fit-out, these are the key criteria that Newmark's Project Management team validates on every project.",
+    "cl.source":"Source: Office Costs & Trends Guide Latin America 2026 · Newmark Project Management · Page 9",
+    "cl.progress":"Completed","cl.of":" / 7 points",
+    "cl.complete":"✓ Checklist complete. Your project is ready to start with world-class criteria.",
+    "cl.reset":"↺ Reset checklist",
+    "team.eyebrow":"The team behind the report","team.title":"Three leaders. One methodology. 14 markets.",
+    "team.c1.title":"Project Management","team.c1.region":"Central America Coverage",
+    "team.c2.title":"Senior Managing Director, PM","team.c2.region":"South America Coverage",
+    "team.c3.title":"Managing Director, PM","team.c3.region":"Mexico Coverage",
+    "cta.title":"Is your office ready<br>for <em>2026?</em>",
+    "cta.body":"Our team can guide you from diagnosis to delivery. The first assessment is free of charge.",
+    "cta.btn1":"Request a free assessment","cta.btn2":"Download the PDF guide",
+    "cta.s1":"Markets","cta.s2":"PM Leaders","cta.s3":"Updated data","cta.s4":"Website",
+    "footer.legal":"Values in USD. Parametric methodology. Subject to exchange rate variation. © 2026 Newmark. All rights reserved."
+  }
+};
+
+const CHECKLIST={
+  es:[
+    {title:"Alinear paleta de colores con tipos de tarea por zona",desc:"Colaboración, social, concentración — cada zona con su criterio cromático definido."},
+    {title:"Solicitar mock-ups físicos en obra",desc:"Validar con la iluminación y mobiliario definitivos antes de aprobar."},
+    {title:"Especificar producto con detalle completo",desc:"Marca, serie, color, código, LRV, acabado, VOC, sistema de aplicación y preparación de superficie."},
+    {title:"Limitar número de colores por frente de trabajo",desc:"Optimizar a 1 base + 1–2 acentos por frente para contener costos y plazos."},
+    {title:"Incluir criterios de aceptación en QA/QC",desc:"Uniformidad, cubrimiento, juntas limpias. Sin criterio no hay control real."},
+    {title:"Plan de mantenimiento preventivo",desc:"Zonas de alto tránsito con pinturas de alta lavabilidad. Calendario de retoques definido."},
+    {title:"Buscar créditos WELL y LEED en materiales",desc:"Materiales de bajas emisiones VOC y confort visual desde el pliego de especificaciones."},
+  ],
+  en:[
+    {title:"Align color palette with task types by zone",desc:"Collaboration, social, focus — each zone with its chromatic criteria defined upfront."},
+    {title:"Request physical mock-ups on site",desc:"Validate with final lighting and furniture before approval."},
+    {title:"Specify product with full detail",desc:"Brand, series, color, code, LRV, finish, VOC, application system and surface preparation."},
+    {title:"Limit number of colors per work front",desc:"Optimize to 1 base + 1–2 accents per work front to control costs and schedule."},
+    {title:"Include acceptance criteria in QA/QC",desc:"Uniformity, coverage, clean joints. Without criteria there is no real quality control."},
+    {title:"Define preventive maintenance plan",desc:"High-traffic areas with high-washability paints. Preventive touch-up calendar established."},
+    {title:"Seek WELL and LEED credits in materials",desc:"Low-VOC emission materials and visual comfort from the specifications brief."},
+  ]
+};
+
+let currentLang='es';
+let checked=new Array(7).fill(false);
+
+function setLang(lang){
+  currentLang=lang;
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active',b.textContent===lang.toUpperCase()));
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const key=el.dataset.i18n;
+    if(T[lang][key]!==undefined) el.innerHTML=T[lang][key];
+  });
+  const v=parseInt(document.getElementById('slider').value);
+  updateSlider(v);
+  buildChecklist();
+  buildCapex();
+  // update popup texts if open
+  const t=PP[lang];
+  if(document.getElementById('pp-title')) document.getElementById('pp-title').innerHTML=t.title;
+  if(document.getElementById('pp-sub')) document.getElementById('pp-sub').textContent=t.sub;
+  if(document.getElementById('pp-l-name')) document.getElementById('pp-l-name').textContent=t.lName;
+  if(document.getElementById('pp-l-company')) document.getElementById('pp-l-company').textContent=t.lCompany;
+  if(document.getElementById('pp-l-email')) document.getElementById('pp-l-email').textContent=t.lEmail;
+  if(document.getElementById('pp-submit')) document.getElementById('pp-submit').textContent=t.submit;
+  if(document.getElementById('pp-privacy')) document.getElementById('pp-privacy').textContent=t.privacy;
+  if(document.getElementById('pp-s-title')) document.getElementById('pp-s-title').textContent=t.sTitle;
+  if(document.getElementById('pp-s-sub')) document.getElementById('pp-s-sub').textContent=t.sSub;
+  if(document.getElementById('pp-s-btn')) document.getElementById('pp-s-btn').textContent=t.sBtn;
+}
+
+/* ── DATA — alphabetical order ── */
+const COUNTRIES=[
+  {flag:'🇦🇷',name:'Argentina',region:'Cono Sur',eff:{m:830,sf:77},med:{m:1150,sf:107},alt:{m:1513,sf:141}},
+  {flag:'🇧🇧',name:'Barbados',region:'Caribe',eff:{m:1500,sf:139},med:{m:1820,sf:169},alt:{m:2150,sf:200}},
+  {flag:'🇧🇷',name:'Brasil',region:'Sudamérica',eff:{m:870,sf:81},med:{m:1025,sf:95},alt:{m:1475,sf:137}},
+  {flag:'🇨🇱',name:'Chile',region:'Sudamérica',eff:{m:1002,sf:93},med:{m:1200,sf:112},alt:{m:1434,sf:133}},
+  {flag:'🇨🇴',name:'Colombia',region:'Sudamérica',eff:{m:920,sf:86},med:{m:1300,sf:114},alt:{m:1620,sf:151}},
+  {flag:'🇨🇷',name:'Costa Rica',region:'Centroamérica',eff:{m:1050,sf:98},med:{m:1400,sf:130},alt:{m:2050,sf:191}},
+  {flag:'🇸🇻',name:'El Salvador',region:'Centroamérica',eff:{m:815,sf:76},med:{m:1328,sf:123},alt:{m:2334,sf:217}},
+  {flag:'🇬🇹',name:'Guatemala',region:'Centroamérica',eff:{m:815,sf:76},med:{m:1328,sf:123},alt:{m:2334,sf:217}},
+  {flag:'🇯🇲',name:'Jamaica',region:'Caribe',eff:{m:1620,sf:151},med:{m:1850,sf:172},alt:{m:2500,sf:232}},
+  {flag:'🇲🇽',name:'México',region:'México',eff:{m:1150,sf:107},med:{m:1580,sf:147},alt:{m:2250,sf:209}},
+  {flag:'🇵🇦',name:'Panamá',region:'Centroamérica',eff:{m:980,sf:91},med:{m:1500,sf:139},alt:{m:1900,sf:177}},
+  {flag:'🇵🇪',name:'Perú',region:'Sudamérica',eff:{m:950,sf:88},med:{m:1200,sf:112},alt:{m:1850,sf:172}},
+  {flag:'🇸🇷',name:'Suriname',region:'Sudamérica',eff:{m:950,sf:88},med:{m:1350,sf:125},alt:{m:1900,sf:177}},
+  {flag:'🇹🇹',name:'Trinidad y Tobago',region:'Caribe',eff:{m:1800,sf:167},med:{m:2100,sf:195},alt:{m:2500,sf:232}},
+];
+const MAX_M=2500;
+const CAPEX={eff:{hard:63,mob:20,soft:17},med:{hard:63,mob:25,soft:12},alt:{hard:58,mob:30,soft:12}};
+
+function buildRows(){
+  const container=document.getElementById('ctry-rows');
+  container.innerHTML='';
+  COUNTRIES.forEach((c,i)=>{
+    const row=document.createElement('div');
+    row.className='ctry-row';row.id='cr-'+i;
+    row.innerHTML=`<div class="cr-country"><span class="cr-flag">${c.flag}</span><div><div class="cr-name">${c.name}</div><div class="cr-region">${c.region}</div></div></div><div class="cr-bar-cell"><div class="cr-bar-wrap" id="bw-${i}"><div class="cr-bar-active" id="ba-${i}" style="width:0%"></div></div></div><div class="cr-val" id="cv-${i}">$0</div><div class="cr-sf" id="csf-${i}">–</div><div class="cr-diff" id="cd-${i}">–</div>`;
+    container.appendChild(row);
+  });
+}
+
+function buildCapex(){
+  const strip=document.getElementById('capex-strip');
+  strip.innerHTML='';
+  const labels={eff:{es:'Estándar Eficiente · CAPEX',en:'Efficient Standard · CAPEX'},med:{es:'Estándar Medio · CAPEX',en:'Mid Standard · CAPEX'},alt:{es:'Estándar Alto · CAPEX',en:'High Standard · CAPEX'}};
+  ['eff','med','alt'].forEach(k=>{
+    const cx=CAPEX[k];
+    const div=document.createElement('div');
+    div.className='cxs-item';div.id='cxs-'+k;
+    div.innerHTML=`<div class="cxs-label">${labels[k][currentLang]}</div><div class="cxs-bars"><div class="cxs-bar h" id="cxb-h-${k}" style="height:0px"></div><div class="cxs-bar m" id="cxb-m-${k}" style="height:0px"></div><div class="cxs-bar s" id="cxb-s-${k}" style="height:0px"></div></div><div class="cxs-pcts"><span class="cxs-pct">${cx.hard}%</span><span class="cxs-pct">${cx.mob}%</span><span class="cxs-pct">${cx.soft}%</span></div>`;
+    strip.appendChild(div);
+  });
+  setTimeout(()=>{
+    ['eff','med','alt'].forEach(k=>{
+      const cx=CAPEX[k];
+      const s=(id,h)=>{const el=document.getElementById(id);if(el)el.style.height=h+'px';};
+      s('cxb-h-'+k,Math.round(cx.hard*.34));s('cxb-m-'+k,Math.round(cx.mob*.34));s('cxb-s-'+k,Math.round(cx.soft*.34));
+    });
+  },700);
+}
+
+function getKey(v){if(v<34)return'eff';if(v<67)return'med';return'alt';}
+function getKeyName(k){const n={eff:{es:'Estándar Eficiente',en:'Efficient Standard'},med:{es:'Estándar Medio',en:'Mid Standard'},alt:{es:'Estándar Alto',en:'High Standard'}};return n[k][currentLang];}
+function getColor(k){return k==='eff'?'#6FA6A7':k==='med'?'#006BB6':'#003E69';}
+
+function updateSlider(v){
+  const k=getKey(v);
+  document.getElementById('rfill').style.width=v+'%';
+  const track=document.getElementById('rtrack');
+  const tw=track.getBoundingClientRect().width||track.offsetWidth;
+  const bpos=17+((v/100)*(tw-34));
+  const bubble=document.getElementById('rbubble');
+  bubble.style.left=bpos+'px';
+  bubble.textContent=getKeyName(k).replace(/(Estándar |Standard )/,'');
+  document.getElementById('sc-std-title').textContent=getKeyName(k);
+  document.getElementById('slbl-eff').classList.toggle('dim',v>=34);
+  document.getElementById('slbl-med').classList.toggle('dim',v<20||v>80);
+  document.getElementById('slbl-alt').classList.toggle('dim',v<67);
+  const vsLabel=k==='eff'?T[currentLang]['cmp.col.base']:T[currentLang]['cmp.col.vs'];
+  document.getElementById('head-diff').textContent=vsLabel;
+  COUNTRIES.forEach((c,i)=>{
+    const data=c[k];
+    const barPct=Math.round((data.m/MAX_M)*100);
+    const bar=document.getElementById('ba-'+i);
+    if(bar){bar.style.width=barPct+'%';bar.style.background=getColor(k);}
+    const cv=document.getElementById('cv-'+i);
+    if(cv){cv.textContent='$'+data.m.toLocaleString();cv.className='cr-val '+k+'-active';}
+    const csf=document.getElementById('csf-'+i);
+    if(csf)csf.textContent='USD '+data.sf;
+    const cd=document.getElementById('cd-'+i);
+    if(cd){
+      if(k==='eff'){cd.textContent='base';cd.className='cr-diff zero';}
+      else{const diff=data.m-c.eff.m;const dp=Math.round((diff/c.eff.m)*100);cd.textContent='+$'+diff.toLocaleString()+' (+'+dp+'%)';cd.className='cr-diff up';}
+    }
+  });
+  ['eff','med','alt'].forEach(kk=>{const el=document.getElementById('cxs-'+kk);if(el)el.style.opacity=kk===k?'1':'0.4';});
+}
+
+/* ── CHECKLIST ── */
+function buildChecklist(){
+  const list=document.getElementById('cl-list');
+  list.innerHTML='';
+  CHECKLIST[currentLang].forEach((item,i)=>{
+    const div=document.createElement('div');
+    div.className='cl-item'+(checked[i]?' checked':'');
+    div.dataset.idx=i;
+    div.innerHTML=`<div class="cl-checkbox"><span class="cl-check-icon">✓</span></div><div class="cl-num">${String(i+1).padStart(2,'0')}</div><div class="cl-text"><div class="cl-item-title">${item.title}</div><div class="cl-item-desc">${item.desc}</div></div>`;
+    div.addEventListener('click',()=>toggleCheck(i));
+    list.appendChild(div);
+  });
+  updateProgress();
+}
+function toggleCheck(i){
+  checked[i]=!checked[i];
+  const item=document.querySelector('.cl-item[data-idx="'+i+'"]');
+  if(item)item.classList.toggle('checked',checked[i]);
+  updateProgress();
+}
+function updateProgress(){
+  const count=checked.filter(Boolean).length;
+  const pct=Math.round((count/7)*100);
+  document.getElementById('cl-bar').style.width=pct+'%';
+  document.getElementById('cl-count').textContent=count;
+  const msg=document.getElementById('cl-complete');
+  if(msg)msg.classList.toggle('show',count===7);
+}
+function resetChecklist(){checked.fill(false);buildChecklist();}
+
+/* ── POPUP ── */
+const PP={
+  es:{title:'Descarga la <em style="color:#23C4FF;">Guía 2026</em>',sub:'Completa tus datos y el equipo de Newmark LATAM se pondrá en contacto contigo.',lName:'Nombre completo',lCompany:'Empresa',lEmail:'Correo electrónico',phName:'Ej. María González',phCompany:'Ej. Empresa S.A.',phEmail:'nombre@empresa.com',submit:'Solicitar guía',privacy:'Newmark respeta tu privacidad. Tu información no será compartida con terceros.',sTitle:'¡Gracias!',sSub:'Tu solicitud fue registrada. Nuestro equipo se pondrá en contacto contigo pronto.',sBtn:'Cerrar',errFill:'Por favor completa todos los campos.',errEmail:'Ingresa un correo electrónico válido.'},
+  en:{title:'Download the <em style="color:#23C4FF;">2026 Guide</em>',sub:'Fill in your details and the Newmark LATAM team will get in touch.',lName:'Full name',lCompany:'Company',lEmail:'Email address',phName:'E.g. Maria Gonzalez',phCompany:'E.g. Company Inc.',phEmail:'name@company.com',submit:'Request guide',privacy:'Newmark respects your privacy. Your information will not be shared with third parties.',sTitle:'Thank you!',sSub:'Your request has been registered. Our team will be in touch shortly.',sBtn:'Close',errFill:'Please fill in all fields.',errEmail:'Please enter a valid email address.'}
+};
+let leads=[];
+
+function openPopup(){
+  const t=PP[currentLang];
+  const ov=document.getElementById('popup-overlay');
+  const box=document.getElementById('popup-box');
+  document.getElementById('pp-title').innerHTML=t.title;
+  document.getElementById('pp-sub').textContent=t.sub;
+  document.getElementById('pp-l-name').textContent=t.lName;
+  document.getElementById('pp-l-company').textContent=t.lCompany;
+  document.getElementById('pp-l-email').textContent=t.lEmail;
+  document.getElementById('pp-name').placeholder=t.phName;
+  document.getElementById('pp-company').placeholder=t.phCompany;
+  document.getElementById('pp-email').placeholder=t.phEmail;
+  document.getElementById('pp-submit').textContent=t.submit;
+  document.getElementById('pp-privacy').textContent=t.privacy;
+  document.getElementById('pp-s-title').textContent=t.sTitle;
+  document.getElementById('pp-s-sub').textContent=t.sSub;
+  document.getElementById('pp-s-btn').textContent=t.sBtn;
+  document.getElementById('pp-name').value='';
+  document.getElementById('pp-company').value='';
+  document.getElementById('pp-email').value='';
+  document.getElementById('pp-body').style.display='block';
+  document.getElementById('pp-success').style.display='none';
+  ov.style.opacity='1';ov.style.pointerEvents='all';
+  box.style.transform='translateY(0) scale(1)';
+}
+function closePopup(){
+  const ov=document.getElementById('popup-overlay');
+  const box=document.getElementById('popup-box');
+  ov.style.opacity='0';ov.style.pointerEvents='none';
+  box.style.transform='translateY(20px) scale(.97)';
+}
+function submitLead(){
+  const t=PP[currentLang];
+  const name=document.getElementById('pp-name').value.trim();
+  const company=document.getElementById('pp-company').value.trim();
+  const email=document.getElementById('pp-email').value.trim();
+  if(!name||!company||!email){alert(t.errFill);return;}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){alert(t.errEmail);return;}
+  const lead={name,company,email,lang:currentLang,date:new Date().toLocaleString()};
+  leads.push(lead);
+  document.getElementById('pp-body').style.display='none';
+  document.getElementById('pp-success').style.display='block';
+}
+document.getElementById('popup-overlay').addEventListener('click',function(e){if(e.target===this)closePopup();});
+
+/* ── INIT ── */
+buildRows();
+buildCapex();
+buildChecklist();
+document.getElementById('slider').addEventListener('input',e=>updateSlider(parseInt(e.target.value)));
+updateSlider(0);
+
+/* SCROLL REVEAL */
+const io=new IntersectionObserver(e=>{e.forEach(en=>{if(en.isIntersecting)en.target.classList.add('up');});},{threshold:.06});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* ═══ SHARE FUNCTIONS ═══ */
+const SHARE_TEXT = {
+  es: {
+    label: 'Compartir este reporte',
+    li: 'Descubre la Guía de Costos y Tendencias de Oficinas en América Latina 2026 de Newmark. 14 mercados, 3 estándares de inversión y benchmarks actualizados para decisiones de Real Estate Corporativo.',
+    wa: '¡Mira esta guía de costos de oficinas en América Latina 2026 de Newmark! 14 mercados, 3 estándares de inversión.',
+    tw: 'Guía de Costos y Tendencias de Oficinas en América Latina 2026 @Newmark. 14 mercados, 3 estándares. #RealEstate #OficinasCorporativas #NewmarkLATAM',
+    em_subject: 'Guía de Costos de Oficinas en América Latina 2026 – Newmark',
+    em_body: 'Te comparto la Guía de Costos y Tendencias de Oficinas en América Latina 2026 de Newmark.\n\nIncluye benchmarks de 14 mercados, 3 estándares de inversión (Eficiente, Medio y Alto) con precios en USD/m² y distribución de CAPEX.\n\nEs una herramienta muy útil para planificar proyectos de adecuación de oficinas en la región.'
+  },
+  en: {
+    label: 'Share this report',
+    li: 'Explore the Newmark 2026 Office Costs & Trends Guide for Latin America. 14 markets, 3 investment standards and updated benchmarks for Corporate Real Estate decisions.',
+    wa: 'Check out this 2026 Latin America Office Costs Guide by Newmark! 14 markets, 3 investment standards.',
+    tw: '2026 Office Costs & Trends Guide for Latin America @Newmark. 14 markets, 3 standards. #RealEstate #CorporateOffice #NewmarkLATAM',
+    em_subject: '2026 Latin America Office Costs Guide – Newmark',
+    em_body: 'I wanted to share the Newmark 2026 Office Costs & Trends Guide for Latin America.\n\nIt includes benchmarks for 14 markets, 3 investment standards (Efficient, Mid and High) with USD/m² prices and CAPEX breakdown.\n\nA very useful tool for planning office fit-out projects in the region.'
+  }
+};
+
+const PAGE_URL = encodeURIComponent(window.location.href);
+
+function shareLinkedIn(){
+  event.preventDefault();
+  const txt = encodeURIComponent(SHARE_TEXT[currentLang].li);
+  window.open('https://www.linkedin.com/sharing/share-offsite/?url='+PAGE_URL+'&summary='+txt,'_blank','width=600,height=600');
+}
+function shareWhatsApp(){
+  event.preventDefault();
+  const txt = encodeURIComponent(SHARE_TEXT[currentLang].wa + ' ' + window.location.href);
+  window.open('https://wa.me/?text='+txt,'_blank');
+}
+function shareTwitter(){
+  event.preventDefault();
+  const txt = encodeURIComponent(SHARE_TEXT[currentLang].tw);
+  window.open('https://twitter.com/intent/tweet?text='+txt+'&url='+PAGE_URL,'_blank','width=600,height=400');
+}
+function shareEmail(){
+  event.preventDefault();
+  const s = encodeURIComponent(SHARE_TEXT[currentLang].em_subject);
+  const b = encodeURIComponent(SHARE_TEXT[currentLang].em_body);
+  window.location.href = 'mailto:?subject='+s+'&body='+b;
+}
+
+// Update share label when lang changes
+function updateShareBar(){
+  const lbl = document.getElementById('share-label');
+  if(lbl) lbl.textContent = SHARE_TEXT[currentLang].label;
+}
+
+// Patch setLang to also update share bar
+const _origSetLang = setLang;
+setLang = function(lang){
+  _origSetLang(lang);
+  updateShareBar();
+};
+
+</script>
+
+
+</body></html>
